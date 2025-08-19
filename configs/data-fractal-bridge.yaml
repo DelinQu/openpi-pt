@@ -1,0 +1,8 @@
+datasets:
+  fractal20220817_data_0.1.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image]
+  
+  bridge_orig_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image_0]

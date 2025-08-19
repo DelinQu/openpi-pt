@@ -1,0 +1,8 @@
+datasets:
+  libero_spatial_no_noops_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, null, observation.images.wrist_image]
+  
+  austin_buds_dataset_converted_externally_to_rlds_0.1.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, null, observation.images.wrist_image]

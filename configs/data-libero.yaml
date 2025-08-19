@@ -1,0 +1,16 @@
+datasets:
+  libero_spatial_no_noops_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, observation.images.wrist_image]
+
+  libero_goal_no_noops_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, observation.images.wrist_image]
+
+  libero_object_no_noops_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, observation.images.wrist_image]
+
+  libero_10_no_noops_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, observation.images.wrist_image]

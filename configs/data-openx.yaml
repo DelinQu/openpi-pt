@@ -1,0 +1,12 @@
+datasets:
+  fractal20220817_data_0.1.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, null, null]
+  
+  bridge_orig_1.0.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image_0, null, null]
+  
+  austin_buds_dataset_converted_externally_to_rlds_0.1.0_lerobot:
+    sampling_strategy: 100%
+    select_video_keys: [observation.images.image, observation.images.wrist_image, null]
